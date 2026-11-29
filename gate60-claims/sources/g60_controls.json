@@ -1,0 +1,147 @@
+{
+ "code_md5": {
+  "p661_gf.py": {
+   "md5": "3001bc3d95e369beb7e3dc763064a3e2",
+   "phase_claim": "3001bc3d95e369beb7e3dc763064a3e2",
+   "match": true
+  },
+  "p691_lib.py": {
+   "md5": "5a726fa9234c5492b3d3c31c84c85464",
+   "phase_claim": "5a726fa9234c5492b3d3c31c84c85464",
+   "match": true
+  }
+ },
+ "provenance": {
+  "repair_note_present": true,
+  "repair_note": "The generation driver's per-process provenance writes raced (parallel drivers, read-modify-write); the merged file retained only part of the entries. This provenance was REBUILT from the block files on disk (md5/shape re-read from each file) with wall times taken from the per-tag generation logs (phase444/work/gen_<tag>.log). The blocks themselves were never affected.",
+  "generator_md5_in_file": "3001bc3d95e369beb7e3dc763064a3e2",
+  "generator_md5_matches": true,
+  "blocks": {
+   "constp_H3_h0.0078125": {
+    "file_md5_match": true,
+    "shape_match": true,
+    "nxi_match": true,
+    "nkp_match": true,
+    "dxi_match": true,
+    "dkp_match": true,
+    "xi_max": 6.0,
+    "kp_max": 6.0,
+    "grid_N_formula_match": true,
+    "beta_xsite_match": true,
+    "dtype": "float64",
+    "all_finite": true,
+    "all_match": true
+   },
+   "constm_H3_h0.0078125": {
+    "file_md5_match": true,
+    "shape_match": true,
+    "nxi_match": true,
+    "nkp_match": true,
+    "dxi_match": true,
+    "dkp_match": true,
+    "xi_max": 6.0,
+    "kp_max": 6.0,
+    "grid_N_formula_match": true,
+    "beta_xsite_match": true,
+    "dtype": "float64",
+    "all_finite": true,
+    "all_match": true
+   },
+   "flat_H3_h0.0078125": {
+    "file_md5_match": true,
+    "shape_match": true,
+    "nxi_match": true,
+    "nkp_match": true,
+    "dxi_match": true,
+    "dkp_match": true,
+    "xi_max": 6.0,
+    "kp_max": 6.0,
+    "grid_N_formula_match": true,
+    "beta_xsite_match": true,
+    "dtype": "float64",
+    "all_finite": true,
+    "all_match": true
+   },
+   "constp_Q2_h0.0078125": {
+    "file_md5_match": true,
+    "shape_match": true,
+    "nxi_match": true,
+    "nkp_match": true,
+    "dxi_match": true,
+    "dkp_match": true,
+    "xi_max": 6.0,
+    "kp_max": 6.0,
+    "grid_N_formula_match": true,
+    "beta_xsite_match": true,
+    "dtype": "float64",
+    "all_finite": true,
+    "all_match": true
+   },
+   "constm_Q2_h0.0078125": {
+    "file_md5_match": true,
+    "shape_match": true,
+    "nxi_match": true,
+    "nkp_match": true,
+    "dxi_match": true,
+    "dkp_match": true,
+    "xi_max": 6.0,
+    "kp_max": 6.0,
+    "grid_N_formula_match": true,
+    "beta_xsite_match": true,
+    "dtype": "float64",
+    "all_finite": true,
+    "all_match": true
+   },
+   "flat_Q2_h0.0078125": {
+    "file_md5_match": true,
+    "shape_match": true,
+    "nxi_match": true,
+    "nkp_match": true,
+    "dxi_match": true,
+    "dkp_match": true,
+    "xi_max": 6.0,
+    "kp_max": 6.0,
+    "grid_N_formula_match": true,
+    "beta_xsite_match": true,
+    "dtype": "float64",
+    "all_finite": true,
+    "all_match": true
+   }
+  }
+ },
+ "C3_file_diff": {
+  "n": 3939,
+  "worst_rel": 0.0,
+  "worst_where": null,
+  "worst_abs": 0.0
+ },
+ "C2_file_diff": {
+  "rho_const_p444": -0.022745503555538192,
+  "rho_const_stored": -0.022745503555538192,
+  "rel_diff_const": 0.0,
+  "rho_flat_p444": -0.030870801291118338,
+  "rho_flat_stored": -0.030870801291118338,
+  "rel_diff_flat": 0.0,
+  "G0_pass_both": true
+ },
+ "p691_check_rerun": {
+  "exit": 0,
+  "n_pass_lines": 33,
+  "n_fail_lines": 0,
+  "last_line": "ALL PASS",
+  "wall_s": 1.2943987846374512
+ },
+ "p444_check_rerun": {
+  "exit": 0,
+  "n_pass_lines": 41,
+  "n_fail_lines": 0,
+  "last_line": "ALL PASS",
+  "wall_s": 1.3359763622283936
+ },
+ "bitwise_H2": {
+  "blocks_bitwise_equal": true,
+  "XI_bitwise_equal": true,
+  "KP_bitwise_equal": true,
+  "regen_wall_s": 83.91785264015198
+ }
+}

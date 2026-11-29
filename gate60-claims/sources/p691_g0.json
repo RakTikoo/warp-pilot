@@ -1,0 +1,74 @@
+{
+ "item": "P69-1 G0 + sign/instrument checks",
+ "G0_reproduction": {
+  "rho_const": -0.022745503555538192,
+  "target": -0.022745503555538192,
+  "rel_diff": 0.0,
+  "rho_flat": -0.030870801291118338,
+  "target_flat": -0.030870801291118338,
+  "rel_diff_flat": 0.0,
+  "fit_max_resid_const": 0.003149859009749869,
+  "fit_max_resid_flat": 0.00016632518241204916,
+  "bracket_const_cut6_by_eps": [
+   0.003994835999474158,
+   0.009653592781894316,
+   0.0007868972397346574,
+   -0.014059483186245503
+  ],
+  "bracket_flat_cut6_by_eps": [
+   0.002417173944524606,
+   -0.004152797441492884,
+   -0.019322810799748402,
+   -0.026574153037770998
+  ],
+  "pass": true
+ },
+ "G1p_flat_FE": {
+  "tau1.0": {
+   "Q_num": 0.0011873576208086454,
+   "Q_analytic": 0.0011873576208086458,
+   "rel_diff": 3.6524873500103947e-16
+  },
+  "tau2.0": {
+   "Q_num": 7.420985130054034e-05,
+   "Q_analytic": 7.420985130054036e-05,
+   "rel_diff": 3.6524873500103947e-16
+  },
+  "pass": true
+ },
+ "sign_checks": {
+  "killing_norm_site": -0.7975,
+  "expected": -0.7975,
+  "S_c_lambda_split": "asserted in T2 grid scan below",
+  "lam_minus_neg_lam_plus_pos_off_origin": true
+ },
+ "T1_toeplitz": {
+  "constp_h0.125": {
+   "max_rel_dev_from_c0_column": 3.5156373568391003e-06
+  },
+  "flat_h0.125": {
+   "max_rel_dev_from_c0_column": 0.004987554492951114
+  },
+  "constp_h0.375": {
+   "max_rel_dev_from_c0_column": 4.2162959845410524e-05
+  }
+ },
+ "T2_closed_form_check": {
+  "const": {
+   "rel_P": 4.035325214676771e-14,
+   "rel_Dxx": 5.499721548083296e-13,
+   "rel_A": 2.710348448954725e-13,
+   "T_FD_pair_analytic_INFO": 0.23091240872594093,
+   "T_S1_analytic_INFO": -1.2864138892450696
+  },
+  "flat": {
+   "rel_P": 1.8461772959331789e-13,
+   "rel_Dxx": 1.8458002172371142e-13,
+   "rel_A": 1.8461772959331789e-13,
+   "T_FD_pair_analytic_INFO": 0.80030724609609,
+   "T_S1_analytic_INFO": -1.3632417908037557
+  }
+ },
+ "T2_pass": true,
+ "G0_pass": true
+}

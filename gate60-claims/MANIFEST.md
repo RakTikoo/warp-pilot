@@ -1,0 +1,31 @@
+# Gate-60 claims — MANIFEST
+
+Bundle assembled on Gate-60's PASS verdict (charge ledger entry 1175; verdict recorded at ledger entry 1463) by the Gate-60 completion coordinator from the gate's deliverables, the gate's original assembly not having persisted (see gate60/G60_RESULTS_PROVENANCE.md, outside this bundle). Version and DOI are assigned by the parent at push time (landing order); RELEASE.md and README_WHATSNEW.md carry the placeholders. sha256 over the bundled files (MANIFEST.md itself excluded):
+
+b9878c42eaa467f4bc4dfad22578624f9107c4f2d0adb78fd579d1ac6845c487  ./GATE60.md
+83d5a615a693f782508dfd775a5f287fbce28ad2f821ecb2abefba22d3c42154  ./GATE60_CHECKPOINT.md
+c6fa828c8e33c32b22303152234d2d7f1f80fde86a30b3d9d8acf744f9b1bc2c  ./README_WHATSNEW.md
+fc30694bc307379dd11a88e26f85c31474596f0f177198be9f0c3f356a7f8f24  ./RELEASE.md
+d27d15420356977af76e86f9e4c65a7b15e501899c1c4670ecd8b51c8a4d3745  ./RESULTS.md
+70a5131e3420a089b8774d7d092a1dac2fed55d13abd9b2673a29a5784e39b18  ./code/g60_controls.py
+bbc9f33d50e36eadffd331ca5a23e3d4ad687e9d6fe6b07f1fa29f481fee24a5  ./code/g60_lib.py
+7cd9c6d38da9f60384b6d09740413fa05ec686595e0874707fce299e7ab213ce  ./code/g60_rung.py
+9c1e06a59df92845e59c1091b83792d42d83e20702980600889accec244c3a6b  ./code/g60_spot.py
+f8b720be6e899c58b91bd67cbbf44960257496de7b651c8e017d0e8817983ce2  ./code/g60_stored.py
+656da88f037c587bd26ec501d1142ed8671c4ddd60823472fc6fc7c2e5013473  ./sources/CHECKPOINT444.md
+869613bfae00eb9481885ea61c22cfbf64930db0a477d2a82f417d3ec88e86e6  ./sources/CHECKPOINT69.md
+3959af40c72f984b3db22a4aa3ba753324e831acc5f7c41581244abb9e55dfbf  ./sources/g60_controls.json
+d1a9d2c7a268200f7206f9caee0b936149906b5dcca775d4bb860178b9d5862b  ./sources/g60_resid.json
+1d7df7772b813bf4e1b6ad4990f6337430b708f421f841ef33266a979032abc0  ./sources/g60_rung.json
+dcd3c8245d4025bb17cabe204c039859a351f53fc443979e50dc0f82af35da71  ./sources/g60_spot.json
+72caa4395bb140565c53b6c2f62abe69b651189cbd23dba8301baa64fde9d32a  ./sources/g60_stored.json
+563f835604a598cd33fdf58c5efe6bf0010595ed00e1774544082813087e15fe  ./sources/p444_block_provenance.json
+21368f74c0e2af49982544f209c5f6e25952c339f5e4d9207c3fd3702f2f65ba  ./sources/p444_controls.json
+9199d72b78817253ca3b4c50b456aff3db33632676341f3bc75a77125f553870  ./sources/p444_g0.json
+6f4327b4d281d248cb7e07005cf3f4b0f5c5fc25f0fe08063661080782ecc2da  ./sources/p444_memo.md
+80a06b452c2a156049db444e676115d4818c192650d41737905df94280f48918  ./sources/p444_results.json
+f7d5b2d2252d92c4ee90a61cf163650da9f35dd6c9ed399ff4361a8d1524c202  ./sources/p444_run_record.md
+9199d72b78817253ca3b4c50b456aff3db33632676341f3bc75a77125f553870  ./sources/p691_g0.json
+ccdcf5a93d73ad8b002985da114afef3f139f3e73d4e6f8fc559fa91cdb60180  ./sources/p691_memo.md
+21368f74c0e2af49982544f209c5f6e25952c339f5e4d9207c3fd3702f2f65ba  ./sources/p691_results.json
+d4bf73e3db2c013e547de459f7c435958257d9330bcc96ad9a877219eb110023  ./sources/p691_run_record.md

@@ -1,0 +1,141 @@
+{
+ "generator": "/home/hatch/workspace/warp-pilot/phase66/p661_gf.py",
+ "generator_md5": "3001bc3d95e369beb7e3dc763064a3e2",
+ "generator_function": "gf_blocks_const (unmodified)",
+ "bitwise_control": "C-4: constp H2 block (h=0.015625, Q baseline) regenerated and compared BITWISE EQUAL to phase69/gf_p66/gf7_constp_H2_h0.015625.npz (blocks, XI, KP) before any new block was generated",
+ "repair_note": "The generation driver's per-process provenance writes raced (parallel drivers, read-modify-write); the merged file retained only part of the entries. This provenance was REBUILT from the block files on disk (md5/shape re-read from each file) with wall times taken from the per-tag generation logs (phase444/work/gen_<tag>.log). The blocks themselves were never affected.",
+ "blocks": {
+  "constp_H3_h0.0078125": {
+   "file": "gf_p444/gf7_constp_H3_h0.0078125.npz",
+   "file_md5": "1a339e609fcbcca6f8fedb8d269e5ca9",
+   "config": "constp",
+   "beta": 0.45,
+   "xsite": 0.0,
+   "L": 200.0,
+   "h": 0.0078125,
+   "dxi": 0.075,
+   "dkp": 0.12,
+   "grid_N": 51201,
+   "nxi": 81,
+   "nkp": 51,
+   "blocks_shape": [
+    81,
+    51,
+    7,
+    7
+   ],
+   "generation_wall_s": 245.6,
+   "machine": "VM (programme venv, Phase-166 pin)"
+  },
+  "constm_H3_h0.0078125": {
+   "file": "gf_p444/gf7_constm_H3_h0.0078125.npz",
+   "file_md5": "5d04d2d5b9c6800daa09dadd2e3cb8d7",
+   "config": "constm",
+   "beta": -0.45,
+   "xsite": 0.0,
+   "L": 200.0,
+   "h": 0.0078125,
+   "dxi": 0.075,
+   "dkp": 0.12,
+   "grid_N": 51201,
+   "nxi": 81,
+   "nkp": 51,
+   "blocks_shape": [
+    81,
+    51,
+    7,
+    7
+   ],
+   "generation_wall_s": 253.6,
+   "machine": "VM (programme venv, Phase-166 pin)"
+  },
+  "flat_H3_h0.0078125": {
+   "file": "gf_p444/gf7_flat_H3_h0.0078125.npz",
+   "file_md5": "52ae568a10c03cbacba42211f111f653",
+   "config": "flat",
+   "beta": 0.0,
+   "xsite": 100.0,
+   "L": 200.0,
+   "h": 0.0078125,
+   "dxi": 0.075,
+   "dkp": 0.12,
+   "grid_N": 51201,
+   "nxi": 81,
+   "nkp": 51,
+   "blocks_shape": [
+    81,
+    51,
+    7,
+    7
+   ],
+   "generation_wall_s": 162.3,
+   "machine": "VM (programme venv, Phase-166 pin)"
+  },
+  "constp_Q2_h0.0078125": {
+   "file": "gf_p444/gf7_constp_Q2_h0.0078125.npz",
+   "file_md5": "5e7722ea65a36ec9926b4eab763e2d82",
+   "config": "constp",
+   "beta": 0.45,
+   "xsite": 0.0,
+   "L": 200.0,
+   "h": 0.0078125,
+   "dxi": 0.01875,
+   "dkp": 0.03,
+   "grid_N": 51201,
+   "nxi": 321,
+   "nkp": 201,
+   "blocks_shape": [
+    321,
+    201,
+    7,
+    7
+   ],
+   "generation_wall_s": 2470.4,
+   "machine": "VM (programme venv, Phase-166 pin)"
+  },
+  "constm_Q2_h0.0078125": {
+   "file": "gf_p444/gf7_constm_Q2_h0.0078125.npz",
+   "file_md5": "e928396a3fad3cfb90e3648671af5b97",
+   "config": "constm",
+   "beta": -0.45,
+   "xsite": 0.0,
+   "L": 200.0,
+   "h": 0.0078125,
+   "dxi": 0.01875,
+   "dkp": 0.03,
+   "grid_N": 51201,
+   "nxi": 321,
+   "nkp": 201,
+   "blocks_shape": [
+    321,
+    201,
+    7,
+    7
+   ],
+   "generation_wall_s": 2643.5,
+   "machine": "VM (programme venv, Phase-166 pin)"
+  },
+  "flat_Q2_h0.0078125": {
+   "file": "gf_p444/gf7_flat_Q2_h0.0078125.npz",
+   "file_md5": "b95660fa76f18f00c3b2ddba30c358ab",
+   "config": "flat",
+   "beta": 0.0,
+   "xsite": 100.0,
+   "L": 200.0,
+   "h": 0.0078125,
+   "dxi": 0.01875,
+   "dkp": 0.03,
+   "grid_N": 51201,
+   "nxi": 321,
+   "nkp": 201,
+   "blocks_shape": [
+    321,
+    201,
+    7,
+    7
+   ],
+   "generation_wall_s": 2016.5,
+   "machine": "VM (programme venv, Phase-166 pin)"
+  }
+ }
+}
