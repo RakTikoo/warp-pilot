@@ -1,0 +1,9 @@
+{
+ "control": "EC-663-4",
+ "pass": true,
+ "fields_compared": 721,
+ "n_diffs": 0,
+ "diffs": [],
+ "wall_s_orig": 424.52521777153015,
+ "wall_s_copy": 350.8897511959076
+}

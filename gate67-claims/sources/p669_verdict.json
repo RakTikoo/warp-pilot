@@ -1,0 +1,219 @@
+{
+ "check_rows_A-669-7": [
+  {
+   "band": "outer",
+   "basis": "original band",
+   "channel": "dec",
+   "max_diff": 1.117640339815102e-09,
+   "ok": true
+  },
+  {
+   "band": "outer",
+   "basis": "original band",
+   "channel": "nec",
+   "max_diff": 9.44106867347118e-10,
+   "ok": true
+  },
+  {
+   "band": "outer",
+   "basis": "original band",
+   "channel": "wec",
+   "max_diff": 9.44106867347118e-10,
+   "ok": true
+  },
+  {
+   "band": "outer",
+   "basis": "original band",
+   "channel": "sec",
+   "max_diff": 9.44106867347118e-10,
+   "ok": true
+  },
+  {
+   "band": "inner",
+   "basis": "original band",
+   "channel": "dec",
+   "max_diff": 2.3669680334734542e-14,
+   "ok": true
+  },
+  {
+   "band": "inner",
+   "basis": "original band",
+   "channel": "wec",
+   "max_diff": 2.3669680334734542e-14,
+   "ok": true
+  },
+  {
+   "band": "inner",
+   "basis": "original band",
+   "channel": "nec",
+   "max_diff": 2.288909394804727e-14,
+   "ok": true
+  },
+  {
+   "band": "inner",
+   "basis": "original band",
+   "channel": "sec",
+   "max_diff": 2.288909394804727e-14,
+   "ok": true
+  },
+  {
+   "band": "span_highr",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "dec",
+   "max_diff": 2.0238493152145766e-09,
+   "ok": true
+  },
+  {
+   "band": "span_node6",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "sec",
+   "max_diff": 5.354178528884401e-09,
+   "ok": true
+  },
+  {
+   "band": "span_highr",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "nec",
+   "max_diff": 2.0238493152145766e-09,
+   "ok": true
+  },
+  {
+   "band": "span_highr",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "wec",
+   "max_diff": 2.0238493152145766e-09,
+   "ok": true
+  },
+  {
+   "band": "span_highr",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "sec",
+   "max_diff": 2.0238493152145766e-09,
+   "ok": true
+  },
+  {
+   "band": "span_node6",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "nec",
+   "max_diff": 5.354178528884401e-09,
+   "ok": true
+  },
+  {
+   "band": "span_node6",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "wec",
+   "max_diff": 5.354178528884401e-09,
+   "ok": true
+  },
+  {
+   "band": "span_node6",
+   "basis": "A-669-7 (discrim point)",
+   "channel": "dec",
+   "max_diff": 5.354178528884401e-09,
+   "ok": true
+  },
+  {
+   "band": "span_R4",
+   "basis": "original band",
+   "channel": "dec",
+   "max_diff": 3.280112284211208e-09,
+   "ok": true
+  },
+  {
+   "band": "span_R4",
+   "basis": "original band",
+   "channel": "wec",
+   "max_diff": 3.280112284211208e-09,
+   "ok": true
+  },
+  {
+   "band": "span_R4",
+   "basis": "original band",
+   "channel": "nec",
+   "max_diff": 3.280112284211208e-09,
+   "ok": true
+  },
+  {
+   "band": "span_R4",
+   "basis": "original band",
+   "channel": "sec",
+   "max_diff": 3.280112284211208e-09,
+   "ok": true
+  }
+ ],
+ "clauses": {
+  "a_controls": {
+   "EC-669-1": true,
+   "EC-669-2": true,
+   "EC-669-3": true,
+   "EC-669-4": true,
+   "EC-669-5": true,
+   "all": true
+  },
+  "b_gate_worst": {
+   "gate_worst": 2.099965502042994e-07,
+   "holds": true,
+   "ss2_f64_worst": 2.099965502042994e-07,
+   "ss3_map_bottom": 6.896234812960969e-05,
+   "ss6_breaks": 0
+  },
+  "c_defended": {
+   "dense_classification": "CONTINUUM-LEGAL",
+   "holds": true,
+   "legal_h0.01875": true,
+   "legal_h0.0375": true
+  },
+  "d_panel": {
+   "concurrence": {
+    "MP1_ss2_dec_argmin": "concurs",
+    "MP2_ss2_sec_argmin": "concurs",
+    "MP3_gapmap_deepest_or_nec": "concurs",
+    "MP4_dense_worst": "concurs",
+    "MP5_r29_dir162_68": "classifier_raised",
+    "MP6_r29_plusx": "undecided_at_gate_precision",
+    "MP7_r3_floor_dir": "concurs",
+    "MP8_r1_deepest_or_668dec": "undecided_at_gate_precision"
+   },
+   "deciding_points": {
+    "MP1_ss2_dec_argmin": "concurs",
+    "MP2_ss2_sec_argmin": "concurs",
+    "MP3_gapmap_deepest_or_nec": "concurs",
+    "MP4_dense_worst": "concurs"
+   },
+   "holds": true
+  },
+  "e_r1": {
+   "breaks": 0,
+   "evals": 14366,
+   "holds": true,
+   "significant_non_typeI_flags": 0
+  },
+  "f_r2": {
+   "arm_i_pass": true,
+   "arm_ii_check_A-669-7_all_ok": true,
+   "arm_ii_check_original_pass": false,
+   "arm_ii_check_worst_original_band": 5.354178528884401e-09,
+   "arm_iii_pass": true,
+   "holds": true,
+   "panel_f64_vs_mp_pass": true,
+   "panel_f64_vs_mp_worst": 1.5662003154201537e-19,
+   "r3_a": {
+    "h0.01875": {
+     "n_sig": 90396,
+     "typeI_frac_sig": 1.0
+    },
+    "h0.0375": {
+     "n_sig": 90396,
+     "typeI_frac_sig": 1.0
+    },
+    "r1_confirmed_endpoints_typeI": true
+   },
+   "r3_c_corrected_holds": true
+  },
+  "g_appendix": {
+   "file": "p669_R4_appendix.md",
+   "written": true
+  }
+ },
+ "verdict": "GATE-67 PASSES"
+}

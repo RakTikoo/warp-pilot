@@ -1,0 +1,38 @@
+{
+ "audit": {
+  "diffs": [],
+  "legal_full_common_bars": true,
+  "n_fields_compared": 65,
+  "ratio_per_h": {
+   "h0.01875": 21.775934927312612,
+   "h0.0375": 21.246553857256412
+  },
+  "ratio_stored": {
+   "h0.01875": 21.775934927312612,
+   "h0.0375": 21.246553857256412
+  },
+  "stored_legal_full_common_bars": true,
+  "wall_s": 5.266209602355957
+ },
+ "dense": {
+  "classification": "CONTINUUM-LEGAL",
+  "dense_worst": 1.983661020217134e-07,
+  "diff": 0.0,
+  "diff_tier_M": 0.0,
+  "stored": 1.983661020217134e-07,
+  "stored_classification": "CONTINUUM-LEGAL",
+  "tier_M": 1.983661020217134e-07,
+  "tier_M_stored": 1.983661020217134e-07,
+  "wall_s": 51.10330247879028,
+  "worst_ec": "dec",
+  "worst_point": [
+   -1.0855052175807127,
+   -23.475051131254215,
+   -13.567809294950006
+  ]
+ },
+ "pass": true,
+ "sha256": "77fe178fff435332dbe81d1b7f528214b8cf62e4b7253cb2ac5edebe6bcbc117",
+ "sha_match": true,
+ "wall_total_s": 74.68886423110962
+}

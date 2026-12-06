@@ -1,0 +1,29 @@
+{
+ "arms": {
+  "i_margin_reduction": {
+   "charpoly": "-(-lam + p1)*(-lam + p2)*(-lam + p3)*(lam + rho)",
+   "charpoly_matches": true,
+   "conditions": {
+    "dec_slack": "min(rho, rho - max_i|p_i|)",
+    "nec_slack": "min_i(rho + p_i)",
+    "sec_slack": "min(nec, rho + p1 + p2 + p3)",
+    "wec_slack": "min(rho, nec)"
+   },
+   "he_iff_margins_nonneg_400_witnesses": true,
+   "pass": true
+  },
+  "iii_static_identities": {
+   "Gtt": "-2*Derivative(m(r), r)/r**2",
+   "checks": {
+    "Grr_eq_0_under_ap": true,
+    "Grr_value": "0",
+    "Gth_eq_8pi*r*rho*ap/2": true,
+    "Gth_value": "m(r)*Derivative(m(r), r)/(r**2*(r - 2*m(r)))",
+    "Gtt_eq_-2mp/r2": true,
+    "target": "m(r)*Derivative(m(r), r)/(r**2*(r - 2*m(r)))"
+   },
+   "pass": true
+  }
+ },
+ "wall_s": 29.596801280975342
+}
