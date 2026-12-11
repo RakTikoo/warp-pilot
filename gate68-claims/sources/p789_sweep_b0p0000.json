@@ -1,0 +1,98 @@
+{
+ "bad": 0,
+ "beta": 0.0,
+ "defended_at_rung": true,
+ "eps": 0.002,
+ "legal_full_common_bars": true,
+ "legality_legal": true,
+ "per_h": {
+  "h0.01875": {
+   "all_sig": {
+    "n_non_typeI_sig": 0,
+    "n_sig": 1248,
+    "per_ec": {
+     "dec": 3.145799984632113e-07,
+     "nec": 3.145799984632113e-07,
+     "sec": 3.143900241046519e-07,
+     "wec": 3.145799984632113e-07
+    },
+    "per_ec_r": {
+     "dec": 3.5000000000000004,
+     "nec": 3.5000000000000004,
+     "sec": 3.5,
+     "wec": 3.5000000000000004
+    },
+    "sampled_nec_min": 3.097443659087845e-07,
+    "typeI_frac": 1.0,
+    "worst": 3.143900241046519e-07,
+    "worst_kind": "sec"
+   },
+   "floor": 1.2493929486747763e-08,
+   "legality": {
+    "core_sampled_nec_min": 3.097443659087845e-07,
+    "floor": 1.2493929486747763e-08,
+    "pass": true,
+    "typeI_frac": 1.0,
+    "worst": 3.143900241046519e-07,
+    "worst_kind": "sec",
+    "worst_over_floor": 25.16342231946511,
+    "worst_r": 3.5
+   },
+   "second_path": {
+    "dec": 3.143065923674628e-07,
+    "nec": 3.143065923674628e-07,
+    "sec": 3.143065923674628e-07,
+    "wec": 3.143065923674628e-07,
+    "worst": 3.143065923674628e-07
+   }
+  },
+  "h0.0375": {
+   "all_sig": {
+    "n_non_typeI_sig": 0,
+    "n_sig": 1248,
+    "per_ec": {
+     "dec": 3.1534832724133403e-07,
+     "nec": 3.1534832724133403e-07,
+     "sec": 3.146174463463456e-07,
+     "wec": 3.1534832724133403e-07
+    },
+    "per_ec_r": {
+     "dec": 3.5000000000000004,
+     "nec": 3.5000000000000004,
+     "sec": 3.5,
+     "wec": 3.5000000000000004
+    },
+    "sampled_nec_min": 3.1071305042511187e-07,
+    "typeI_frac": 1.0,
+    "worst": 3.146174463463456e-07,
+    "worst_kind": "sec"
+   },
+   "floor": 1.2717913157965603e-08,
+   "legality": {
+    "core_sampled_nec_min": 3.1071305042511187e-07,
+    "floor": 1.2717913157965603e-08,
+    "pass": true,
+    "typeI_frac": 1.0,
+    "worst": 3.146174463463456e-07,
+    "worst_kind": "sec",
+    "worst_over_floor": 24.738134506704935,
+    "worst_r": 3.5
+   },
+   "second_path": {
+    "dec": 3.1430639919001233e-07,
+    "nec": 3.1430639919001233e-07,
+    "sec": 3.1430639919001233e-07,
+    "wec": 3.1430639919001233e-07,
+    "worst": 3.1430639919001233e-07
+   }
+  }
+ },
+ "second_path_sign_agreement": true,
+ "spend": {
+  "audits": 4,
+  "refined": 2,
+  "screens": 0
+ },
+ "tier_M": 3.143900241046519e-07,
+ "wall_s": 4.606226444244385
+}

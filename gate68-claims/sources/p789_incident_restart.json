@@ -1,0 +1,5 @@
+{
+ "incident": "I-789-1",
+ "what": "runtime restart killed the campaign process mid-round-4 (115 of its rows banked); relaunch resumed from the fsync banks by deterministic replay, no banked read lost, no evaluation re-paid",
+ "unix": 1797011160.6824296
+}

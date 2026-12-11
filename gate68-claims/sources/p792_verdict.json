@@ -1,0 +1,110 @@
+{
+ "phase": 792,
+ "gate": "GATE-68",
+ "subject": "789 carried member: Gate-67 y at eps = 2e-3 under 788 closure, beta = 0.1363",
+ "verdict": "INCOMPLETE",
+ "member_clauses_pass": true,
+ "instrument_clauses_pass": false,
+ "clauses": {
+  "a_entry_controls": true,
+  "b_gate_scope_worst": {
+   "value": 1.3352117697299643e-07,
+   "g1_float64_arm": 1.3352117697299643e-07,
+   "gapmap_bottom": 6.615871530951381e-05,
+   "gapmap_supp_bottom": null,
+   "pass": true
+  },
+  "c_defended_at_gate_scope": {
+   "legality_legal": true,
+   "second_path_sign_agreement": true,
+   "legal_full_common_bars": true,
+   "dense_classification": "CONTINUUM-LEGAL",
+   "pass": true
+  },
+  "d_panel": {
+   "deciding_points": [
+    "MP1",
+    "MP2",
+    "MP3",
+    "MP4"
+   ],
+   "coverage_points": [
+    "MP5",
+    "MP6",
+    "MP7",
+    "MP8"
+   ],
+   "undecided_points": [
+    "MP8"
+   ],
+   "member_discordance": [],
+   "instrument_blocks": [
+    {
+     "point": "MP1",
+     "kind": "classifier_flag_discrepancy",
+     "reason": "no_unique_timelike_eigenvector",
+     "normalised_eta2": [
+      -0.34328860342602013,
+      0.34329036426515247,
+      0.9999850585690235,
+      1.0
+     ]
+    },
+    {
+     "point": "MP2",
+     "kind": "classifier_flag_discrepancy",
+     "reason": "no_unique_timelike_eigenvector",
+     "normalised_eta2": [
+      -0.34328860342602013,
+      0.34329036426515247,
+      0.9999850585690235,
+      1.0
+     ]
+    },
+    {
+     "point": "MP4",
+     "kind": "classifier_flag_discrepancy",
+     "reason": "no_unique_timelike_eigenvector",
+     "normalised_eta2": [
+      -0.41035533258151685,
+      0.4103874575861062,
+      0.9998092756255103,
+      1.0
+     ]
+    }
+   ],
+   "member_pass": true,
+   "instrument_pass": false
+  },
+  "e_r1_no_break": {
+   "confirmed_breaks": 0,
+   "confirmed_sig_non_typeI": 0,
+   "r1_evals": 9563,
+   "r1_supp_evals": 1160,
+   "pass": true
+  },
+  "f_r2_r3": {
+   "r2_pass": true,
+   "r3_pass": false,
+   "r3_a_pass": true,
+   "r3_b_pass": false,
+   "r3_c_pass": true,
+   "member_pass": true,
+   "instrument_pass": false
+  },
+  "g_r4_written": true
+ },
+ "gate_scope_worst": 1.3352117697299643e-07,
+ "spend": {
+  "audits": 32,
+  "screens": 23226,
+  "refined": 637
+ },
+ "spend_caps": {
+  "audits": 200,
+  "screens": 25000,
+  "refined": 4000
+ },
+ "fence_start_unix": 1797015457.0662856,
+ "assembled_unix": 1797020415.0203156
+}

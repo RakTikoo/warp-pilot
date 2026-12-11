@@ -1,0 +1,428 @@
+{
+ "step": "2(c)",
+ "classifier_file": "/home/hatch/workspace/warp-pilot/phase793/work/p663_mp.py",
+ "step2ab": {
+  "cb_pass": true,
+  "cb2_gate67_regression_max_diff": 0.0,
+  "cb2_within_stated_bars": true
+ },
+ "quote_reproduction": {
+  "pass": true,
+  "checks": {
+   "tier_M": {
+    "got": 1.8277521018470714e-07,
+    "want": 1.8277521018470714e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "bad": {
+    "got": 0,
+    "want": 0,
+    "pass": true
+   },
+   "defended": {
+    "got": true,
+    "want": true,
+    "pass": true
+   },
+   "legal_full_common_bars": {
+    "got": true,
+    "want": true,
+    "pass": true
+   },
+   "second_path_sign_agreement": {
+    "got": true,
+    "want": true,
+    "pass": true
+   },
+   "h0.0375.per_ec.nec": {
+    "got": 2.0993316503412322e-07,
+    "want": 2.0993316503412322e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.per_ec.wec": {
+    "got": 2.0993316503412322e-07,
+    "want": 2.0993316503412322e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.per_ec.sec": {
+    "got": 2.0993316503412322e-07,
+    "want": 2.0993316503412322e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.per_ec.dec": {
+    "got": 1.8277521018470714e-07,
+    "want": 1.8277521018470714e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.worst": {
+    "got": 1.8277521018470714e-07,
+    "want": 1.8277521018470714e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.typeI_frac": {
+    "got": 1.0,
+    "want": 1.0,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.legality.worst": {
+    "got": 1.8277521018470714e-07,
+    "want": 1.8277521018470714e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.legality.worst_over_floor": {
+    "got": 14.876902029029928,
+    "want": 14.876902029029928,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.legality.floor": {
+    "got": 1.2285838128667524e-08,
+    "want": 1.2285838128667524e-08,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.nec": {
+    "got": 2.1151621757477125e-07,
+    "want": 2.1151621757477125e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.wec": {
+    "got": 2.1151621757477125e-07,
+    "want": 2.1151621757477125e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.sec": {
+    "got": 2.1151621757477125e-07,
+    "want": 2.1151621757477125e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.dec": {
+    "got": 1.843711837546662e-07,
+    "want": 1.843711837546662e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.worst": {
+    "got": 1.843711837546662e-07,
+    "want": 1.843711837546662e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.typeI_frac": {
+    "got": 1.0,
+    "want": 1.0,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.legality.worst": {
+    "got": 1.843711837546662e-07,
+    "want": 1.843711837546662e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.legality.worst_over_floor": {
+    "got": 15.298181043430152,
+    "want": 15.298181043430152,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.legality.floor": {
+    "got": 1.2051836962267154e-08,
+    "want": 1.2051836962267154e-08,
+    "diff": 0.0,
+    "pass": true
+   }
+  }
+ },
+ "rung_b0_reproduction": {
+  "pass": true,
+  "checks": {
+   "tier_M": {
+    "got": 3.143900241046519e-07,
+    "want": 3.143900241046519e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "bad": {
+    "got": 0,
+    "want": 0,
+    "pass": true
+   },
+   "defended_at_rung": {
+    "got": true,
+    "want": true,
+    "pass": true
+   },
+   "legal_full_common_bars": {
+    "got": true,
+    "want": true,
+    "pass": true
+   },
+   "second_path_sign_agreement": {
+    "got": true,
+    "want": true,
+    "pass": true
+   },
+   "legality_legal": {
+    "got": true,
+    "want": true,
+    "pass": true
+   },
+   "h0.0375.per_ec.nec": {
+    "got": 3.1534832724133403e-07,
+    "want": 3.1534832724133403e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.per_ec.wec": {
+    "got": 3.1534832724133403e-07,
+    "want": 3.1534832724133403e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.per_ec.sec": {
+    "got": 3.146174463463456e-07,
+    "want": 3.146174463463456e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.per_ec.dec": {
+    "got": 3.1534832724133403e-07,
+    "want": 3.1534832724133403e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.worst": {
+    "got": 3.146174463463456e-07,
+    "want": 3.146174463463456e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.typeI_frac": {
+    "got": 1.0,
+    "want": 1.0,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.legality.worst": {
+    "got": 3.146174463463456e-07,
+    "want": 3.146174463463456e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.legality.worst_over_floor": {
+    "got": 24.738134506704935,
+    "want": 24.738134506704935,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.0375.legality.floor": {
+    "got": 1.2717913157965603e-08,
+    "want": 1.2717913157965603e-08,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.nec": {
+    "got": 3.145799984632113e-07,
+    "want": 3.145799984632113e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.wec": {
+    "got": 3.145799984632113e-07,
+    "want": 3.145799984632113e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.sec": {
+    "got": 3.143900241046519e-07,
+    "want": 3.143900241046519e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.per_ec.dec": {
+    "got": 3.145799984632113e-07,
+    "want": 3.145799984632113e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.worst": {
+    "got": 3.143900241046519e-07,
+    "want": 3.143900241046519e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.typeI_frac": {
+    "got": 1.0,
+    "want": 1.0,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.legality.worst": {
+    "got": 3.143900241046519e-07,
+    "want": 3.143900241046519e-07,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.legality.worst_over_floor": {
+    "got": 25.16342231946511,
+    "want": 25.16342231946511,
+    "diff": 0.0,
+    "pass": true
+   },
+   "h0.01875.legality.floor": {
+    "got": 1.2493929486747763e-08,
+    "want": 1.2493929486747763e-08,
+    "diff": 0.0,
+    "pass": true
+   }
+  }
+ },
+ "panel_old_classifiable_reproduction": {
+  "points": {
+   "MP3": {
+    "typeI_new": true,
+    "typeI_banked": true,
+    "diffs": {
+     "nec": 0.0,
+     "wec": 0.0,
+     "sec": 0.0,
+     "dec": 0.0,
+     "rho_eig": 0.0,
+     "rho_plus_min_p": 0.0
+    },
+    "p_all_diffs": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "root_classes_new": [
+     "timelike",
+     "spacelike",
+     "spacelike",
+     "spacelike"
+    ],
+    "root_classes_banked": [
+     "timelike",
+     "spacelike",
+     "spacelike",
+     "spacelike"
+    ],
+    "root_classes_match": true,
+    "pass": true
+   },
+   "MP6": {
+    "typeI_new": true,
+    "typeI_banked": true,
+    "diffs": {
+     "nec": 0.0,
+     "wec": 0.0,
+     "sec": 0.0,
+     "dec": 0.0,
+     "rho_eig": 0.0,
+     "rho_plus_min_p": 0.0
+    },
+    "p_all_diffs": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "root_classes_new": [
+     "spacelike",
+     "spacelike",
+     "timelike",
+     "spacelike"
+    ],
+    "root_classes_banked": [
+     "spacelike",
+     "spacelike",
+     "timelike",
+     "spacelike"
+    ],
+    "root_classes_match": true,
+    "pass": true
+   },
+   "MP7": {
+    "typeI_new": true,
+    "typeI_banked": true,
+    "diffs": {
+     "nec": 0.0,
+     "wec": 0.0,
+     "sec": 0.0,
+     "dec": 0.0,
+     "rho_eig": 0.0,
+     "rho_plus_min_p": 0.0
+    },
+    "p_all_diffs": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "root_classes_new": [
+     "timelike",
+     "spacelike",
+     "spacelike",
+     "spacelike"
+    ],
+    "root_classes_banked": [
+     "timelike",
+     "spacelike",
+     "spacelike",
+     "spacelike"
+    ],
+    "root_classes_match": true,
+    "pass": true
+   },
+   "MP8": {
+    "typeI_new": true,
+    "typeI_banked": true,
+    "diffs": {
+     "nec": 0.0,
+     "wec": 0.0,
+     "sec": 0.0,
+     "dec": 0.0,
+     "rho_eig": 0.0,
+     "rho_plus_min_p": 0.0
+    },
+    "p_all_diffs": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "root_classes_new": [
+     "timelike",
+     "spacelike",
+     "spacelike",
+     "spacelike"
+    ],
+    "root_classes_banked": [
+     "timelike",
+     "spacelike",
+     "spacelike",
+     "spacelike"
+    ],
+    "root_classes_match": true,
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "pass": true,
+ "spend": {
+  "audits": 8,
+  "screens": 0,
+  "refined": 8
+ },
+ "wall_s": 149.79569387435913
+}

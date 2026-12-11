@@ -1,0 +1,207 @@
+{
+ "a_typeI_premise": {
+  "h0.0375": {
+   "typeI_frac": 1.0,
+   "n_sig": 90396
+  },
+  "h0.01875": {
+   "typeI_frac": 1.0,
+   "n_sig": 90396
+  },
+  "r1_endpoints": {
+   "n": 60,
+   "n_significant": 0,
+   "all_typeI_significant": true,
+   "coverage_note": "all 60 polish endpoints are nonsignificant (the attack polishes left the significant region for the vacuum noise floor); 2 of them are non-Type-I at h = 0.01875 at scale ~1e-14 (deep-vacuum noise tensors), recorded as coverage, not premise"
+  }
+ },
+ "a_pass": true,
+ "b_uniqueness": {
+  "MP1": {
+   "classes": [
+    "timelike",
+    "spacelike",
+    "spacelike",
+    "null"
+   ],
+   "one_timelike": true,
+   "no_null": false,
+   "n_roots_classified": 4
+  },
+  "MP2": {
+   "classes": [
+    "timelike",
+    "spacelike",
+    "spacelike",
+    "null"
+   ],
+   "one_timelike": true,
+   "no_null": false,
+   "n_roots_classified": 4
+  },
+  "MP3": {
+   "classes": [
+    "timelike",
+    "spacelike",
+    "spacelike",
+    "spacelike"
+   ],
+   "one_timelike": true,
+   "no_null": true,
+   "n_roots_classified": 4
+  },
+  "MP4": {
+   "classes": [
+    "timelike",
+    "spacelike",
+    "spacelike",
+    "null"
+   ],
+   "one_timelike": true,
+   "no_null": false,
+   "n_roots_classified": 4
+  },
+  "MP5": {
+   "classes": [],
+   "one_timelike": false,
+   "no_null": true,
+   "n_roots_classified": 0
+  },
+  "MP6": {
+   "classes": [
+    "spacelike",
+    "spacelike",
+    "timelike",
+    "spacelike"
+   ],
+   "one_timelike": true,
+   "no_null": true,
+   "n_roots_classified": 4
+  },
+  "MP7": {
+   "classes": [
+    "timelike",
+    "spacelike",
+    "spacelike",
+    "spacelike"
+   ],
+   "one_timelike": true,
+   "no_null": true,
+   "n_roots_classified": 4
+  },
+  "MP8": {
+   "classes": [
+    "timelike",
+    "spacelike",
+    "spacelike",
+    "spacelike"
+   ],
+   "one_timelike": true,
+   "no_null": true,
+   "n_roots_classified": 4
+  }
+ },
+ "b_pass": false,
+ "c_sampled_nec": {
+  "MP1": {
+   "sampled": {
+    "n162": 2.576980200180072e-08,
+    "n642": 2.4694560375072518e-08,
+    "n2570": 2.4678666133390403e-08
+   },
+   "analytic_nec": 1.381518639026431e-07,
+   "converging": true,
+   "sign_agrees": true,
+   "ratio_2570": 0.17863433352431413,
+   "ratio_in_(0,1]": true
+  },
+  "MP2": {
+   "sampled": {
+    "n162": 2.576980200180072e-08,
+    "n642": 2.4694560375072518e-08,
+    "n2570": 2.4678666133390403e-08
+   },
+   "analytic_nec": 1.381518639026431e-07,
+   "converging": true,
+   "sign_agrees": true,
+   "ratio_2570": 0.17863433352431413,
+   "ratio_in_(0,1]": true
+  },
+  "MP3": {
+   "sampled": {
+    "n162": 2.3653665889679495e-05,
+    "n642": 2.279944621045365e-05,
+    "n2570": 2.2538472363623012e-05
+   },
+   "analytic_nec": 6.616612352725929e-05,
+   "converging": true,
+   "sign_agrees": true,
+   "ratio_2570": 0.3406346202877905,
+   "ratio_in_(0,1]": true
+  },
+  "MP4": {
+   "sampled": {
+    "n162": 3.4255186149371995e-08,
+    "n642": 3.2982815609140504e-08,
+    "n2570": 3.2577434800869096e-08
+   },
+   "analytic_nec": 1.5300468531811e-07,
+   "converging": true,
+   "sign_agrees": true,
+   "ratio_2570": 0.2129178902798812,
+   "ratio_in_(0,1]": true
+  },
+  "MP5": {
+   "sampled": {
+    "n162": -2.7030446448034805e-10,
+    "n642": -2.7229851133860453e-10,
+    "n2570": -2.728104089084279e-10
+   },
+   "analytic_nec": -2.7285868452083083e-10,
+   "converging": true,
+   "sign_agrees": true,
+   "ratio_2570": 0.9998230746714633,
+   "ratio_in_(0,1]": true
+  },
+  "MP6": {
+   "sampled": {
+    "n162": -2.858889066038207e-10,
+    "n642": -2.8588913687166085e-10,
+    "n2570": -2.8588915155356386e-10
+   },
+   "analytic_nec": -2.858891525307332e-10,
+   "converging": true,
+   "sign_agrees": true,
+   "ratio_2570": 0.9999999965819992,
+   "ratio_in_(0,1]": true
+  },
+  "MP7": {
+   "sampled": {
+    "n162": 9.087679376904082e-09,
+    "n642": 9.083515297094683e-09,
+    "n2570": 9.0755209307473e-09
+   },
+   "analytic_nec": 1.234398785246981e-08,
+   "converging": false,
+   "sign_agrees": true,
+   "ratio_2570": 0.7352179084437005,
+   "ratio_in_(0,1]": true
+  },
+  "MP8": {
+   "sampled": {
+    "n162": -5.881097379947826e-10,
+    "n642": -5.890566826880816e-10,
+    "n2570": -5.910733183928005e-10
+   },
+   "analytic_nec": -6.480629727102562e-10,
+   "converging": false,
+   "sign_agrees": true,
+   "ratio_2570": 0.9120615484647735,
+   "ratio_in_(0,1]": true
+  }
+ },
+ "c_pass": true,
+ "d_reduction_statement": "For Type-I tensors the all-observer conditions reduce to the eigenvalue margins (SS5(i)); the Type-I premise holds over the gate-scope significant set at both spacings and over the attack's confirmed endpoints (a); the timelike eigenvalue is unique with no null root at every panel point (b); the sampled NEC is an exact sign test with the eigenframe boost factor kappa in (0, 1] (A-669-8), and it agrees in sign with the analytic margin at every panel point (c).",
+ "pass": false,
+ "wall_s": 0.12508606910705566
+}

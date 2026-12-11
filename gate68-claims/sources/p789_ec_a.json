@@ -1,0 +1,10 @@
+{
+ "ec_a_max_abs_diff_closed_eps0_vs_native": 0.0,
+ "ec_a_pass": true,
+ "spend": {
+  "audits": 0,
+  "refined": 0,
+  "screens": 0
+ },
+ "wall_s": 15.328155994415283
+}

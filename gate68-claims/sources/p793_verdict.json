@@ -1,0 +1,101 @@
+{
+ "phase": 793,
+ "gate": "GATE-68",
+ "subject": "789 carried member: Gate-67 y at eps = 2e-3 under 788 closure, beta = 0.1363",
+ "verdict": "GATE-68 PASSES",
+ "member_clauses_pass": true,
+ "instrument_clauses_pass": true,
+ "clauses": {
+  "a_entry_controls": true,
+  "b_gate_scope_worst": {
+   "value": 1.3352117697299643e-07,
+   "g1_float64_arm": 1.3352117697299643e-07,
+   "gapmap_bottom": 6.615871530951381e-05,
+   "gapmap_supp_bottom": null,
+   "pass": true
+  },
+  "c_defended_at_gate_scope": {
+   "legality_legal": true,
+   "second_path_sign_agreement": true,
+   "legal_full_common_bars": true,
+   "dense_classification": "CONTINUUM-LEGAL",
+   "pass": true
+  },
+  "d_panel": {
+   "deciding_points": [
+    "MP1",
+    "MP2",
+    "MP3",
+    "MP4"
+   ],
+   "coverage_points": [
+    "MP5",
+    "MP6",
+    "MP7",
+    "MP8"
+   ],
+   "undecided_points": [
+    "MP8"
+   ],
+   "member_discordance": [],
+   "instrument_blocks": [],
+   "member_pass": true,
+   "instrument_pass": true
+  },
+  "e_r1_no_break": {
+   "confirmed_breaks": 0,
+   "confirmed_sig_non_typeI": 0,
+   "r1_evals": 9563,
+   "r1_supp_evals": 1160,
+   "pass": true
+  },
+  "f_r2_r3": {
+   "r2_pass": true,
+   "r3_pass": true,
+   "r3_a_pass": true,
+   "r3_b_pass": true,
+   "r3_c_pass": true,
+   "r3_b_rule": "SS7(b) as registered (uniqueness at the deciding points; a raise at a coverage point is recorded, not a failure) -- see p793_r3.json",
+   "member_pass": true,
+   "instrument_pass": true
+  },
+  "g_r4_written": true
+ },
+ "gate_scope_worst": 1.3352117697299643e-07,
+ "repair": {
+  "instrument": "p663_mp.margins_mp_repaired",
+  "defect": "the k == 1 Gram test classified eta^2 of the UNNORMALISED Riesz-projector pivot column against the absolute GRAM_TOL = 1e-15; at MP1/MP2/MP4 the pivot column has norm ~1e-10, so a genuinely spacelike root read as null",
+  "fix": "normalise the projector basis vector before _eta2 (one logical change, phase793/work/p663_mp.py; the phase663 original is untouched and recoverable)",
+  "original_sha256": "20bb9fe604e7347d8a68a6c89801f8c9caa3145f6b5d3836ac2110065115d7f2",
+  "repaired_sha256": "4de0410300791bc5c3084c2c2ef641be4aeb92789b33fd3d63d63e826c5469e9"
+ },
+ "step2_validation": {
+  "a_cb1_cb5_under_repaired": true,
+  "b_gate67_regression": {
+   "cb2_pass": true,
+   "max_diff_all_channels": 0.0
+  },
+  "c_789_carried_quote_diff0": true,
+  "c_beta0_rung_diff0": true,
+  "c_panel_old_classifiable_diff0": true,
+  "pass": true
+ },
+ "spend_phase793": {
+  "audits": 8,
+  "screens": 0,
+  "refined": 28
+ },
+ "spend_caps_phase793": {
+  "audits": 60,
+  "screens": 8000,
+  "refined": 1500
+ },
+ "spend_phase792_banked": {
+  "audits": 32,
+  "screens": 23226,
+  "refined": 637
+ },
+ "supersedes": "p792_verdict.json (INCOMPLETE, instrument-discrepancy path)",
+ "fence": "48 h from 2026-12-11",
+ "assembled_unix": 1797021198.322094
+}

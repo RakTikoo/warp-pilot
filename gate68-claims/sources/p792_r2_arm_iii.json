@@ -1,0 +1,10 @@
+{
+ "arm": "SS5(iii) static identities",
+ "Gtt_identity_zero": true,
+ "Grr_zero_under_relation": true,
+ "Gthth_identity_zero": true,
+ "Gphiphi_equals_Gthth": true,
+ "spectrum": "{-rho, 0, r rho A'/2, r rho A'/2} for the mixed Eulerian That under the a' relation",
+ "pass": true,
+ "wall_s": 12.887161254882812
+}
