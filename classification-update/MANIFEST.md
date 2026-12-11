@@ -1,0 +1,34 @@
+# Classification update — MANIFEST
+
+Bundle assembled from the charge ledger entries 1673–1776 and the phase memos of the period since the Gate-67 object release. Version and DOI are assigned by the parent at push time (landing order); RELEASE.md and README_WHATSNEW.md carry the placeholders. sha256 over the bundled files (MANIFEST.md itself excluded):
+
+82cd41de361bdefcbd3b044c927c294867067b7f8439b70774edbfb8b4c4bab3  ./CLASSIFICATION_UPDATE.md
+bb31b307d457bc1a9fef060e51d5b522eceb1cbdbe55a2969138d6613d07446f  ./README_WHATSNEW.md
+0dc135e4d21a1db4ca1337f776dab0efaf7c3d40565ad01d335df41fdae5344c  ./RELEASE.md
+185dbf6897ae5218ebd246c2ca452a63c8a3e0a6a2f2a6fd3006063884ccaab0  ./RESULTS.md
+af272805c92dc0f519efe94a472d42144feefeba758e0dd7d40c06d29ae1c5d2  ./sources/ledger_entries_1673-1776.txt
+2211ff5975666f077388158e02c6cd0e6fb710fef8a7e54d5df8ac6d7a186b46  ./sources/p687_memo.md
+3d0757d2cd687fec30c51b2acdfbf7eea0866540ccdd9b2ed81bd417232021db  ./sources/p706_memo.md
+a3e348d6942ba149a5657bac3530b1b687147a6d676508ac5371185073df3ec1  ./sources/p710_memo.md
+e3304212c63d57d55b7d62280d952327f0d2bba3f8140e577796c5cf6e164c0e  ./sources/p711_memo.md
+68a03486fef66713ef2e5239379c81d7c4d82f4ce31bdd9c4271930af06b5902  ./sources/p714_memo.md
+cf99924a98e99d050e9bb64fa5f17955ecd8dc180cd9bf00cba57602bb86f406  ./sources/p715_memo.md
+123a117cf462bacd93dce48f935bdf0848f3738b70943972141b239ca826d689  ./sources/p722_memo.md
+084fe065523c5f473e2621b35d4a7e5d996e904236abb5a60b26e0748bebecde  ./sources/p725_memo.md
+c6c6408feca44f134076cb1c42ce07e5f9e5eff3c12432874c4656b7f999ba25  ./sources/p727_memo.md
+176dd1b7be6fd2ac55e5278e6b29b41c8c02e614b24b7aa2ae4732f79ddd13af  ./sources/p729_memo.md
+62293b352af5443674f059f674a4b474117bac28751d04e7a480cdd0968e7e43  ./sources/p731_memo.md
+022bee8abe69a8709b781109d3e5dc1d51007c993c67e44796e008b78fdd6e04  ./sources/p732_memo.md
+3a8a70250980cc4723f2db0f3b7b6d2bae49a9a93e2be96e402ae7d187c61304  ./sources/p734_memo.md
+90f140647889827f1d48a7baf26ab4bc9e3606a5a9ddcd225c1d84cc1758bcb9  ./sources/p737_memo.md
+c37c3d1ee7264f808c6f3b779f1affcfb4d26d855537b9034e28fd3a670732e6  ./sources/p738_memo.md
+b247977a1076444984cc1846fc5cd6a7decce5586c84f97141b0afa337607a27  ./sources/p739_memo.md
+007c429290b59fe1bf24718930d8dae18dd4c9dad7abc6ec5e8c93725f2726df  ./sources/p741_memo.md
+1e015ae6bd49684a5cd3344c51efe0db23feecce526b2994fd2512fe6c429047  ./sources/p742_memo.md
+2e33adda1d5bd09e970bd6095fec84c3ac1dda9dbe26dc83c90feb38411ac4e0  ./sources/p744_memo.md
+645613204cb423823ad71dcf4944f0feb07d9fb5e8fc89d290cb61ce838b066c  ./sources/p745_memo.md
+22a2a9e90f4312379161d9466d5ca823749928e6590e63f9feb08da441e71b71  ./sources/p746_memo.md
+ea70e3e28a764d7351d374fa31c4dc1f1e319fd22adb477a52211305926a408b  ./sources/p747_memo.md
+bd43c94724e71086e55398e2ef6124b220b549c7cf7e340b7338b965d14d35de  ./sources/p748_memo.md
+43d05dff2fde86d01ef43c87f074b261fd9f7ed328b83d1666b38df4df9cb9ea  ./sources/p749_memo.md
+268e4824597f28708fcb8e81f7920f43f103a219f1d845effee731629c7469f4  ./sources/p751_memo.md
