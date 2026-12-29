@@ -1,0 +1,386 @@
+{
+ "schema": {
+  "description": "Machine-readable verification manifest for the warp-pilot v1.63.0 claim (the GH-3 closed shell). Plain JSON, no external standard: top-level sections are 'object' (what the claim is about), 'frozen_configuration' (the fixed construction and the programme's standing bars), 'deciding_figures' (the banked values an independent check must reproduce, each with its bar and the comparison a checker should apply), 'beta_sweep' (the margin read across the operating parameter), 'independent_second_path' (the claim-gate audit's second-path agreement), 'true_frame_confirmation', 'open_limbs' (the claim's unmet limbs, carried as data), and 'publication' (identifiers and the frozen published bundle). All figures are transcribed from the programme's banked records named in each section's 'source' field; nothing here is a new measurement.",
+  "version": "1.0",
+  "generated_by": "warp-pilot phase 1666, from the banked record only"
+ },
+ "object": {
+  "description": "The object identifiers: the GH-3 background candidate and the dressed ladder built on it.",
+  "name": "GH-3 closed shell (ladder v2 on the GH-3 background)",
+  "candidate_file": "phase1591/results/p1591_candidate.json (programme record; the published claim document is claim_gh3.md in the release bundle)",
+  "candidate_sha256": "30003878dc1c87d41becbc568a3780456b11fb12d03b5bf1c9032bcb1fdd1442",
+  "provenance": "Background banked at phase 1591 (KT-GHOST-3, KT-PASS; ledger entry 2883); zero state continuum-defended at phase 1593; dressed ladder v2 (242 states) with ruled replacements of phases 1628, 1629, 1637 and 1641; claim assembled at phase 1642 (p1642_claim.md).",
+  "radial_span": [
+   4.3105,
+   4.6695
+  ],
+  "structural_band": [
+   4.47,
+   4.51
+  ],
+  "ladder_states": 242,
+  "ladder_composition": "241 rungs + 1 inserted state at r = 4.6585625",
+  "decided_states": 3722,
+  "decided_set_composition": "242 ladder states + 3,480 chain states covering 231 of the span's 240 gaps (gap 235 certified in its two-half-gap form); the nine named-open gaps contribute no decided states",
+  "operating_point_beta": 1.0,
+  "beta_meaning": "beta is a metric parameter of the configuration (pattern slope), not a speed of anything; a pass at beta = 1.0 is not superluminal standing, not FTL legality, and not a working drive (Q-speed, phase1632 claim form)"
+ },
+ "frozen_configuration": {
+  "description": "The fixed construction parameters and standing bars against which the deciding figures were read.",
+  "background_construction": "curvature-prescribed profiles with all 8 kappa amplitudes exactly 0 (the constant plateau, da0 = +1.0)",
+  "margin_floor_F": 1e-08,
+  "margin_design_target_F_t": 5e-08,
+  "materiality_EPS": 1e-06,
+  "eom_row_bar": 0.001,
+  "lab_frame_row_design_bar": 0.0006,
+  "energy_conditions": [
+   "NEC",
+   "WEC",
+   "SEC",
+   "DEC"
+  ],
+  "energy_condition_standard": "all four conditions pointwise, all-observer (Hawking-Ellis Type-I eigenvalue margins), total stress including every gravity-sector contribution",
+  "continuum_standard": "margins certified between sample points by the margin-variation certificate (phases 986/987 form), not by sampling alone"
+ },
+ "deciding_figures": {
+  "description": "The banked deciding values, each with the bar it was read against and the comparison a checker applies.",
+  "background_zero_state": {
+   "source": "phase 1593 (KT-SHELL-0) via p1642_claim.md section 1",
+   "fine_read_radii": 3841,
+   "fine_read_min_margin": {
+    "value": 4.471334062397248e-07,
+    "bar": 1e-08,
+    "test": "value > bar"
+   },
+   "certified_gaps": "240/240",
+   "certified_continuum_min_margin": {
+    "value": 4.466378015568903e-07,
+    "bar": 1e-08,
+    "test": "value > bar",
+    "note": "about 45x F"
+   }
+  },
+  "static_ladder": {
+   "source": "phase 1631 (EOM-CONFIRM-PASS, zero notes) via p1642_claim.md section 1",
+   "states": 242,
+   "min_margin_C": {
+    "value": 5.1475791105759505e-06,
+    "at": "rung:4.5003125",
+    "bar": 1e-08,
+    "test": "value > bar"
+   },
+   "min_margin_0": {
+    "value": 5.429296374759307e-06,
+    "bar": 1e-08,
+    "test": "value > bar"
+   },
+   "worst_static_row": {
+    "value": 0.0004997826300922702,
+    "at": "rung:4.32925",
+    "bar": 0.001,
+    "test": "value <= bar"
+   },
+   "worst_lab_frame_row": {
+    "value": 0.0005952813067411932,
+    "bar": 0.001,
+    "test": "value <= bar"
+   },
+   "min_translating_margin_static_read": {
+    "value": 5.372146817228529e-06,
+    "bar": 1e-08,
+    "test": "value > bar"
+   },
+   "non_type_I_points": 0
+  },
+  "motion": {
+   "source": "phases 1632 + 1633, as amended by 1641 stage M; claim form phase1632/results/p1632_claim_form.txt",
+   "pose": "rigid translation g(t, x) = g_0(x - beta t e_x) at beta = beta_op = 1.0, lab adapted frame",
+   "decided_states": 3722,
+   "min_translating_margin": {
+    "value": 5.178224435575807e-06,
+    "at": "gap139j5",
+    "bar": 1e-08,
+    "test": "value > bar"
+   },
+   "worst_lab_frame_row": {
+    "value": 0.0009530291656656411,
+    "at": "gap63j15",
+    "bar": 0.001,
+    "test": "value <= bar"
+   },
+   "non_type_I_points": 0,
+   "time_independence_certificate": "C2 exact: B_t = 0; the full set re-read at t = 0.37 reproduces t = 0.9 at worst diff exactly 0.0",
+   "scale_free_defect": {
+    "relative_defect": 0.0788338163658334,
+    "at": "rung:4.4984375",
+    "precedent_bar": 0.0013953597259090543,
+    "headroom_factor": 56.497127516328774,
+    "note": "the defect limb re-posed in scale-free form at ledger entry 2926; the factor is defect / precedent bar carried as headroom over the C1 precedent's passing standard"
+   }
+  },
+  "dwell": {
+   "source": "phase 1634; claim form phase1634/results/p1634_claim_form.txt",
+   "status": "CARRIED",
+   "basis": "the translating configuration is an exact rigid translation; its audit read is stationary in t as a theorem of the pose, verified over the decided set at two epochs (t = 0.37 against t = 0.9) at diff exactly 0.0 on margins, Type-I pattern and row fields",
+   "scope_note": "discharged for the rigid translating pose only; asserts nothing about stability under perturbation, starting or stopping"
+  },
+  "causality": {
+   "source": "phase 1641 (CAUSALITY-PASS); claim form phase1641/results/p1641_claim_form.txt",
+   "form": "single-configuration chronology certificate (phase 679's C-1 form) at beta = beta_op = 1.0",
+   "decided_states": 3722,
+   "weakest_comoving_time_component_g_prime_uu": {
+    "value": -0.0045604118653544985,
+    "at": "rung:4.4909375",
+    "bar": 0.0,
+    "test": "value < bar (strictly negative at every decided state)"
+   },
+   "weakest_generator_xi_minus": {
+    "value": -0.5793403168109963,
+    "at": "rung:4.63825",
+    "bar": 0.0,
+    "test": "value < bar (both light-cone generators timelike)"
+   },
+   "global_min_first_null_beta": {
+    "value": 1.0532990994012517,
+    "at": "rung:4.63825",
+    "bar": 1.0,
+    "test": "value > bar (above the operating point at every decided state)"
+   },
+   "mp_confirmations": "100/100 at dps 50",
+   "non_type_I_points": 0,
+   "scope_note": "one configuration in one pose; pairs of configurations, return journeys, signalling and the horizon read are not posed"
+  }
+ },
+ "beta_sweep": {
+  "description": "The margin read over all 3,722 decided states at the registered parameter rungs (phase 1642, limb (iii)); debt = decided states not TYPE-I-CLEAN at the rung.",
+  "source": "phase1642/results/p1642_claim.md section 5",
+  "table": [
+   {
+    "beta": 0.0,
+    "debt": 0,
+    "min_margin": 5.429296374759307e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 0.1363,
+    "debt": 0,
+    "min_margin": 5.422804776444856e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 0.25,
+    "debt": 0,
+    "min_margin": 5.407688910497033e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 0.5,
+    "debt": 0,
+    "min_margin": 5.346620533808188e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 0.75,
+    "debt": 0,
+    "min_margin": 5.255840914653032e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 0.9,
+    "debt": 0,
+    "min_margin": 5.192207075788158e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 1.0,
+    "debt": 0,
+    "min_margin": 5.1475791105759505e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 1.01,
+    "debt": 0,
+    "min_margin": 5.143053137701692e-06,
+    "argmin": "rung:4.5003125"
+   },
+   {
+    "beta": 1.02,
+    "debt": 0,
+    "min_margin": 5.138518326286423e-06,
+    "argmin": "rung:4.5003125"
+   }
+  ],
+  "post_claim_extension": {
+   "source": "phase 1648 (ONSET-ABOVE-CAP), carried in the published bundle as subsequent_headroom_verdict_1648.json; outside the audited claim",
+   "clean_through_beta": 1.5,
+   "min_margin_at_1.50": {
+    "value": 4.889357148152307e-06,
+    "at": "gap150j3",
+    "debt": 0
+   },
+   "onset": "above 1.50, unprobed; parameter headroom only, not an FTL test"
+  }
+ },
+ "independent_second_path": {
+  "description": "Claim-gate audit tranche 3 (phase 1650): an independent implementation from a mathematics-only specification, under certified isolation, at 50-digit precision.",
+  "source": "phase1650/results/p1650_verdict.json",
+  "verdict": "SECOND-PATH-AGREE",
+  "verification_grade": "A",
+  "bar": {
+   "kind": "scalar absolute agreement",
+   "value": 1e-12,
+   "class": "COMPARISON (different assembly routes by construction)"
+  },
+  "worst_scalar_diff": 3.5e-16,
+  "worst_scalar_diff_subject": "SP-2 margin_0 at rung 4.5003125 (banked 5.429296374759307e-06, independent 5.4292963751103739348451127059175488969625498772277e-06)",
+  "subjects": {
+   "SP-1": "GH-3 zero state at r = 4.3105: margin_C banked 4.471334062397248e-07, independent diff 6.6e-23; Type-I classification exact on both legs",
+   "SP-2": "rung 4.5003125 full static read: margin_C diff 7.0e-18, margin_0 diff 3.5e-16, all EOM rows agreed, Type-I classification exact (78 points)",
+   "SP-3": "chronology quantities: weakest xi_- -0.5793403168109963 (diff 2.0e-18), minimum first-null beta 1.0532990994012517 (diff 4.1e-18), weakest g'^uu -0.0045604118653544985 (diff 4.5e-19)"
+  },
+  "spec_sha256": "02ad6f5b031100a4e034623ffba6b48174b8317270214ed39613417aca3613d2",
+  "data_sha256": "262f5fa9e4ef2b78107b2e2786775cf7b06680f01f257324433fc2e7194543a8"
+ },
+ "true_frame_confirmation": {
+  "description": "The full true-frame limb of the phase 1642 sitting: the true adapted frame (the reference for wrapped points) confirmed through the corrected mp assembly at dps 50 on the registered sample.",
+  "source": "phase1642/results/p1642_claim.md section 6 (p1642_tf.json)",
+  "points_confirmed": "161/161",
+  "bar": {
+   "kind": "|mp - f64| per point",
+   "value": 1e-09,
+   "test": "worst <= bar"
+  },
+  "worst_abs_diff": 7.022106420645491e-16
+ },
+ "open_limbs": {
+  "description": "The claim's unmet limbs, carried on its face as data. A checker reproducing every deciding figure above has reproduced the claim exactly as published, including these open items.",
+  "td_breathing": {
+   "status": "OPEN (unmet)",
+   "source": "phases 1612 (K-TD) and 1613 (anatomy), via p1642_claim.md section 2",
+   "eligible_cells": [
+    {
+     "eps": 2.5e-05,
+     "omega": 5305.632
+    }
+   ],
+   "merged_scan_debt_points": 11547,
+   "worst_margin": {
+    "value": -0.003168264595371277,
+    "at": "rung:4.319875"
+   },
+   "defect_at_deciding_point": {
+    "value": 0.0031839060185540682,
+    "bar": 0.01,
+    "test": "inside the bar; the limb fails on the margin/debt side, not the defect side"
+   },
+   "reopening": "(a) the parent restates the TD claim form; (b) an object is banked whose static margins at the deciding states are of order 1.0e-02 or larger; (c) a margin-targeted solve pose passes its stage-0 kill-test. No re-presentation of the same pose at a re-chosen (eps, omega) under the standing bars reopens it."
+  },
+  "formation_from_rest": {
+   "status": "RESTED in both forms tried",
+   "source": "phases 1614 (K-FORM) and 1618 (K-FORM-2), via p1642_claim.md section 4",
+   "form_A": "straight ramp killed at slice s = 0.375 on row restoration at rung:4.6695 (margins passed over all 242 states, min margin 4.4920961622119115e-06, debt 0)",
+   "form_B": "solved-state ramp killed at rung 4.47: the slice polish consumed its registered per-state cap (4 blocks) without solving, from a seed worst row of 0.10382580617412385; the remaining 241 states unposed",
+   "reopening": "a per-state solver measurably stronger than the 4-block slice polish at the refusing state, or an object whose winners sit closer to the EOM surface along the ray"
+  },
+  "named_open_gaps": {
+   "count": 9,
+   "band_local": [
+    36,
+    51,
+    52,
+    53,
+    67,
+    68,
+    91,
+    92
+   ],
+   "global": [
+    88,
+    103,
+    104,
+    105,
+    119,
+    120,
+    143,
+    144
+   ],
+   "plus": "gap 89 (global) rests named-open (ledger entry 2933): its certificate is priced by a fixed endpoint whose margin ceiling sits an order below its chain; every registered chain form is decided there",
+   "effect": "their chain states are not decided states of the claim; the ladder's radial continuum certificates do not extend over them"
+  },
+  "not_posed": [
+   "the harshest gate (programme entry 1852) — its subject, an FTL-legal candidate, does not exist",
+   "two-configuration causality (read C-2) and the horizon read (C-3)",
+   "payload or information transport (the journey construction; scoped at phase 1661, its stage 0 killed at both interfaces at phase 1664 — the shell as published is a wall without an interior solution or an exterior frame)"
+  ]
+ },
+ "publication": {
+  "description": "Identifiers and the frozen published bundle (redacted variant, phase 1656 manifest).",
+  "version": "v1.63.0",
+  "version_doi": "10.5281/zenodo.25749636",
+  "concept_doi": "10.5281/zenodo.24425078",
+  "github_release": "https://github.com/RakTikoo/warp-pilot/releases/tag/v1.63.0",
+  "bundle_files": [
+   {
+    "name": "statement.md",
+    "sha256": "370f32af78fded4d8448410e89986f864738c656a00f14f884a22af02bf3fdd8",
+    "bytes": 14933
+   },
+   {
+    "name": "claim_gh3.md",
+    "sha256": "807c4f8a719369ccbba5fa2d695edc38e2fddd2616a59eb6c6edcadf858e4aff",
+    "bytes": 15122
+   },
+   {
+    "name": "audit_scoping_memo_1643.md",
+    "sha256": "2af8e8b759448d9e1dad84ebaa4b0ebcb8dfe654734e173f2680358b8be33b93",
+    "bytes": 14348
+   },
+   {
+    "name": "audit_tranche1_literature_verdict_1645.json",
+    "sha256": "efa19b41dcf28113d64c8e9ce44bd9f28fb48784eda49a5e8a3372b79ef2c077",
+    "bytes": 5993
+   },
+   {
+    "name": "audit_tranche2_comparison_table_1646.md",
+    "sha256": "9de21fdc3e3b8ad2b980b599ad172d2310a3f9ffa539b87f7f5f120abb5a2319",
+    "bytes": 13786
+   },
+   {
+    "name": "audit_tranche3_second_path_verdict_1650.json",
+    "sha256": "4a7a27ea979be0fa42dbef080ce24cfba4e0565157245a90bfbeabf1d40b2a7a",
+    "bytes": 7219
+   },
+   {
+    "name": "audit_council_verdict_1652.json",
+    "sha256": "e5d6d83272ec867e2336c3cd957766b8ca7cf1e941cca40aeaafab00bc5ae6fc",
+    "bytes": 7966
+   },
+   {
+    "name": "audit_council_synthesis_1652.md",
+    "sha256": "957a21dfdd9ba8c47b7f376b8e306934423631116822227ab2064e46d3638db8",
+    "bytes": 11310
+   },
+   {
+    "name": "audit_supplement_verdict_1654.json",
+    "sha256": "e31f50845ab2f879111be4e176089bee82df993b76d7bf87602c8f89223a2336",
+    "bytes": 9242
+   },
+   {
+    "name": "subsequent_headroom_verdict_1648.json",
+    "sha256": "3619d5baa49abf5e70ebd6902751b4ffb4ef4a0e3607356bf1b5b6412cd8573e",
+    "bytes": 4007
+   },
+   {
+    "name": "figure_trace_1649.json",
+    "sha256": "1dcb14abb3f0f9c89ebb66984b88a1d709b2d6a4c30648f74e22cdfe7f1c76dc",
+    "bytes": 7282
+   },
+   {
+    "name": "MANIFEST.md",
+    "sha256": "054841b7941a223f70ef50abd095359c741234c9cfcf9ab3516530f6e6389ef9",
+    "bytes": 2306
+   }
+  ],
+  "bundle_total_bytes": 113514
+ }
+}
