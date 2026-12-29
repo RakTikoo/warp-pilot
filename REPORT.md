@@ -1,3 +1,13 @@
+> **Status note — added 29 December 2026.** This file is the internal
+> report of 21 November 2026, preserved unchanged below as a historical
+> record. It predates, and is superseded by, the GH-3 result published
+> 29 December 2026: see the README and `verification_manifest_v1630.json`
+> (release v1.63.0; Zenodo DOI 10.5281/zenodo.25749636). Statements below
+> about the programme's status and publication position describe
+> November 2026, not the current position.
+
+---
+
 # FTL / Warp Pilot — Final Internal Report
 
 **Status:** ledger fully closed 2026-11-21 (continuation session 3).
